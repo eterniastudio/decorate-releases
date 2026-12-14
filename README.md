@@ -2,7 +2,7 @@
 
 [Download the Windows installer](https://github.com/eterniastudio/decorate-releases/releases/latest/download/Decorate-Setup.exe) · [Portable ZIP](https://github.com/eterniastudio/decorate-releases/releases/latest/download/Decorate-Windows-x64.zip) · [All releases](https://github.com/eterniastudio/decorate-releases/releases)
 
-Design a home, furnish the rooms, and tune the daylight. Start with an editable cottage or choose an empty plot. Press **F5** for a guided build that saves separately. Point at a pillow or cabinet handle and press **F** to edit that part.
+Design a home, furnish the rooms, and tune the daylight. Start with an editable cottage or choose an empty plot. Press **F5** for a guided build that saves separately. Point at a pillow or cabinet handle and tap **Alt** to style that part. Hold **Alt** to see the name and highlight, then release to open **Style**. **Alt-click** and **F** also work. To remap the shortcut, use **F2 → Keys → Editing**.
 
 ## Windows x64
 
