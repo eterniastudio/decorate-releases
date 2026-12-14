@@ -14,7 +14,7 @@ Use 64-bit Windows 10 or 11 with a current Vulkan graphics driver. Player data s
 
 ## Verify a download
 
-The launcher verifies an RSA-3072 signature and SHA-256 file hashes before activating an update. The installer and ZIP have detached signatures. Windows may show an unknown publisher prompt because these builds do not have an Authenticode certificate.
+The launcher verifies an RSA-3072 signature and SHA-256 file hashes before activating an update. The installer and ZIP have detached signatures. The signed 0.2.1 installer, launcher, and game also have timestamped Authenticode signatures. To check an executable in Windows, right-click it and open **Properties → Digital Signatures → Details**. SmartScreen may still warn about a new download.
 
 Download the matching **.sig** and **Decorate-Publisher.pem** from the [release](https://github.com/eterniastudio/decorate-releases/releases/latest). The SHA-256 fingerprint of the exact public key file is `952de3f9d29c0a24d5c7520d3926e9d57f1c9b9ed0bee727ede81ebdb0b2a9f3`. With OpenSSL available, verify the key and your chosen file locally.
 
